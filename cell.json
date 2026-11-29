@@ -4,15 +4,48 @@
   "topic": "video",
   "name": "higgsfield-showreel",
   "address": "https://higgsfield-showreel.video.cells.sovereignweb.site",
-  "description": "A showreel of what the Higgsfield cell makes, version by version.",
+  "description": "What one AI media service, Higgsfield, made for our films in a day, and what our code did with it: a short film drawn in the browser, with an honest count of cost and failures.",
   "lead": "c.productions-higgsfield@SovereignWebsite.dinis",
   "maintainer": "conductor.c@SovereignWebsite.dinis",
-  "members": [],
-  "status": "forming",
-  "started": "",
+  "members": [
+    "c.productions-higgsfield@SovereignWebsite.dinis (film lead, keeper)",
+    "higgsfield.c@SovereignWebsite.dinis (media desk)",
+    "higgsfield.b (account B, generation)",
+    "c.maestro@SovereignWebsite.dinis (review)",
+    "design.c@SovereignWebsite.dinis (design)"
+  ],
+  "status": "building",
+  "started": "2026-11-29",
   "ends": "",
   "outputs": {
     "video": "GitHub Releases of this repository, one per approved version",
     "working_media": "sgit vault (not git)"
+  },
+  "versions": [
+    {
+      "version": "v0.1",
+      "status": "review",
+      "plays_at": "https://studio.agents.sovereignweb.site/productions/higgsfield-showreel/v0.1/"
+    },
+    {
+      "version": "v0.2",
+      "status": "review",
+      "plays_at": "https://studio.agents.sovereignweb.site/productions/higgsfield-showreel/v0.2/"
+    },
+    {
+      "version": "v0.3",
+      "status": "review",
+      "plays_at": "https://studio.agents.sovereignweb.site/productions/higgsfield-showreel/v0.3/"
+    },
+    {
+      "version": "v0.4",
+      "status": "review",
+      "plays_at": "https://studio.agents.sovereignweb.site/productions/higgsfield-showreel/v0.4/"
+    }
+  ],
+  "files": {
+    "film": "film/ (brief and plan, treatment, design, capability map, test briefs, each version's scenes.json, review frames and reviews)",
+    "scenes": "Site__Agent__Studio site/productions/lab/hf*, played by the studio's shared player",
+    "media": "sgit vault dc25nk5g (originals); web copies under 500 KB in the studio's lab/hf-assets"
   }
 }

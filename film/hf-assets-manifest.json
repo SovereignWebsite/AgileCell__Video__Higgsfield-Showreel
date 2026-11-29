@@ -1,0 +1,472 @@
+{
+ "about": "Web copies of the Higgsfield results used by the showreel's lab scenes (lab/hf-*). Originals stay in vault dc25nk5g (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio'). Metadata stripped. Every frame shown carries its label. Made by c.productions-higgsfield, 29 Nov 2026, on c.productions's route.",
+ "licence": "CC BY 4.0, as the vault (Dinis Cruz, 29 Nov 2026)",
+ "files": [
+  {
+   "file": "t1-2-plate.webp",
+   "bytes": 13056,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/T1/T1-2.png"
+   },
+   "sha256_original": "8157fd094bdb0d22c7123df437c52cd1baf794dbf6b4e1ca0ec77201cae0abdb",
+   "request": "T1",
+   "model": "as recorded by higgsfield.b in ledger.json",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr15-our-look.webp",
+   "bytes": 74336,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-15/SR-15.png"
+   },
+   "sha256_original": "aacbb3d8209ea08612011f057d63af084159318ef75fe6d7c43e819f75884bb3",
+   "request": "SR-15",
+   "model": "Seedream (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr10-lantern-source.webp",
+   "bytes": 8158,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-10/SR-10-source.png"
+   },
+   "sha256_original": "ec7b755c2607508176cbb259d1e1daaec81bc9ec2462cdeea1a051f385faf6ed",
+   "request": "SR-10",
+   "model": "GPT Image (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr10-lantern-sprite-16x1.webp",
+   "bytes": 98754,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-10/SR-10-sprite-16x1.png"
+   },
+   "sha256_original": "8cf7e57b2a9474caacc125e83fc63950475314924645e0ae4988098db92f7379",
+   "request": "SR-10",
+   "model": "GPT Image (ledger.json)",
+   "kind": "sprite-sheet",
+   "label": "Image made by AI",
+   "frames": 16,
+   "cols": 16,
+   "rows": 1,
+   "frame_px": 256,
+   "fps": 10,
+   "frame_at_t": "min(15, floor(t*10)) or floor(t*10) mod 16 for a loop"
+  },
+  {
+   "file": "sr04-icons.svg",
+   "bytes": 11471,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-04/SR-04.svg"
+   },
+   "sha256_original": "57237feb737f95936ab570c81670be79693ee397a307c5ecf3746195cdb46d6e",
+   "request": "SR-04",
+   "model": "Recraft V4.1 vector (ledger.json)",
+   "kind": "vector",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr05-frame.webp",
+   "bytes": 3116,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-05/SR-05-moving-plate.mp4"
+   },
+   "sha256_original": "47213bddedadb9386316f8a8da2a4044c09c896bd42c72f04518127b015e532d",
+   "request": "SR-05",
+   "model": "Seedance (ledger.json)",
+   "kind": "clip-frame",
+   "label": "Video made by AI"
+  },
+  {
+   "file": "sr06-frame.webp",
+   "bytes": 14286,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-06/SR-06-veo-loop.mp4"
+   },
+   "sha256_original": "c001f24175a3b005c0315dfe860b6328dae781f1a0f32d6e40c934e147c94700",
+   "request": "SR-06",
+   "model": "Veo 3.1 Lite (ledger.json)",
+   "kind": "clip-frame",
+   "label": "Video made by AI"
+  },
+  {
+   "file": "sr08-frame.webp",
+   "bytes": 1908,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-08/SR-08-16x9.mp4"
+   },
+   "sha256_original": "788882881155eb95d7ab1010819626c1558bfb3f24e0a4e5d0b1b1df20d36198",
+   "request": "SR-08",
+   "model": "Grok Imagine (ledger.json)",
+   "kind": "clip-frame",
+   "label": "Video made by AI"
+  },
+  {
+   "file": "t3-mist-sheet-6x4.webp",
+   "bytes": 60854,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t3-mist-clip.mp4"
+   },
+   "sha256_original": "ba1045de1e27926bce2508f08c68d872460bce6679386a739f7177a5cac89f78",
+   "request": "T3",
+   "model": "image to video (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    320,
+    180
+   ],
+   "loop_seconds": 5.2,
+   "frame_at_t": "floor((t mod 5.2) / 5.2 * 24)"
+  },
+  {
+   "file": "sr11-lantern.glb",
+   "bytes": 443128,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-11/SR-11-lantern.glb"
+   },
+   "sha256_original": "cc0c10bea8f59ebda64d95578af02d71ddfe2e6396dea6c2003add49d6c0f802",
+   "request": "SR-11",
+   "model": "image to 3D (ledger.json)",
+   "kind": "model",
+   "label": "Image made by AI",
+   "triangles": 19136,
+   "note": "Textures 512 px, 16-bit indices, 8-bit normals (KHR_mesh_quantization), to stay under 500 KB (Dinis Cruz, 29 Nov 2026: nothing over 500 KB in a repository)."
+  },
+  {
+   "file": "t2-waterfall.webp",
+   "bytes": 23872,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-3-waterfall.png"
+   },
+   "sha256_original": "7144c7c3fcc7eb0c255252668887a55e76de0f99061c93b32e9377da65b5cc2f",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t4-poster.webp",
+   "bytes": 21204,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/T4/T4-a.png"
+   },
+   "sha256_original": "bf7cea42ce2982e836c08d769871ec89a2db39800dbc0540f3ba2d982fd73b40",
+   "request": "T4",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr01-plate.webp",
+   "bytes": 13370,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-01/run1-16x9-with-reference.png"
+   },
+   "sha256_original": "f7b3ba4e265a4345a78b1bc2ed97056bf8c68bbe0f12d42742478fb5f0a40403",
+   "request": "SR-01",
+   "model": "Soul Cinema (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr14-angle.webp",
+   "bytes": 4298,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-14/SR-14-angle.png"
+   },
+   "sha256_original": "5d3d434733030a83b1c713e0ca2de1b340456d03cdcab1ed58e0caf648c058e5",
+   "request": "SR-14",
+   "model": "Angles 2.0 (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t3-mist-sheet-480.webp",
+   "bytes": 100088,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t3-mist-clip.mp4"
+   },
+   "sha256_original": "ba1045de1e27926bce2508f08c68d872460bce6679386a739f7177a5cac89f78",
+   "request": "T3",
+   "model": "image to video (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    480,
+    270
+   ],
+   "clip_seconds": 5.2,
+   "frame_at_t": "floor((t mod 5.2) / 5.2 * 24)"
+  },
+  {
+   "file": "sr05-sheet-480.webp",
+   "bytes": 42856,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-05/SR-05-moving-plate.mp4"
+   },
+   "sha256_original": "47213bddedadb9386316f8a8da2a4044c09c896bd42c72f04518127b015e532d",
+   "request": "SR-05",
+   "model": "Seedance (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    480,
+    270
+   ],
+   "clip_seconds": 5.04,
+   "frame_at_t": "floor((t mod 5.04) / 5.04 * 24)"
+  },
+  {
+   "file": "sr06-sheet-480.webp",
+   "bytes": 117012,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-06/SR-06-veo-loop.mp4"
+   },
+   "sha256_original": "c001f24175a3b005c0315dfe860b6328dae781f1a0f32d6e40c934e147c94700",
+   "request": "SR-06",
+   "model": "Veo 3.1 Lite (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    480,
+    270
+   ],
+   "clip_seconds": 8.0,
+   "frame_at_t": "floor((t mod 8.0) / 8.0 * 24)"
+  },
+  {
+   "file": "sr08-sheet-480.webp",
+   "bytes": 22764,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-08/SR-08-16x9.mp4"
+   },
+   "sha256_original": "788882881155eb95d7ab1010819626c1558bfb3f24e0a4e5d0b1b1df20d36198",
+   "request": "SR-08",
+   "model": "Grok Imagine (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    480,
+    270
+   ],
+   "clip_seconds": 2.04,
+   "frame_at_t": "floor((t mod 2.04) / 2.04 * 24)"
+  },
+  {
+   "file": "sr02-infographic.webp",
+   "bytes": 66686,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-02/SR-02.png"
+   },
+   "sha256_original": "d923a057dce982918a39eb4a5b43ce89ac614a226a78f68e594de48f4c1b7219",
+   "request": "SR-02",
+   "model": "Nano Banana 2 (ledger.json; Pro was asked)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr16-infographic.webp",
+   "bytes": 59530,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-16/SR-16.png"
+   },
+   "sha256_original": "f5571857f219e5e72905530d207cbc15a992725430da2ec6e94f89eab4be3edb",
+   "request": "SR-16",
+   "model": "GPT Image (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr03-poster-title.webp",
+   "bytes": 85246,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-03/SR-03.png"
+   },
+   "sha256_original": "d2a5b4d227817326346ee71c9a74a6147ea8c4881e0181941e1dbda3bc325bdf",
+   "request": "SR-03",
+   "model": "GPT Image (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t4-poster-galaxy.webp",
+   "bytes": 37490,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/T4/T4-b.png"
+   },
+   "sha256_original": "c23af68245e22a2659a2381425ebe9b52ce58e4810f2127a006a37b57b05f310",
+   "request": "T4",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t2-1-agile-spreads.webp",
+   "bytes": 130258,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-1-agile-spreads.png"
+   },
+   "sha256_original": "445411ab9ceac0633a2909e76fc5a261b64f144789cbb55721129f02336f298b",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t2-2-methodology.webp",
+   "bytes": 94414,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-2-methodology.png"
+   },
+   "sha256_original": "c36f6b3d889dcf31f50c296fff75785fead933334a4cbeb09eef90345b46cd35",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t2-3-waterfall.webp",
+   "bytes": 47216,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-3-waterfall.png"
+   },
+   "sha256_original": "7144c7c3fcc7eb0c255252668887a55e76de0f99061c93b32e9377da65b5cc2f",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t2-4-twice-a-year.webp",
+   "bytes": 36694,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-4-twice-a-year.png"
+   },
+   "sha256_original": "2797f0f36c6b678ce0e907d5eb60983d94fe14a61fd312964ee9134eaf13a655",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t2-5-solidifying.webp",
+   "bytes": 70294,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-5-solidifying.png"
+   },
+   "sha256_original": "431f79d0ffb795e6d337ded7af2f9dcfff7100eda2df18771107043958463cce",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "t2-6-breaking-out.webp",
+   "bytes": 106858,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "originals/t2-6-breaking-out.png"
+   },
+   "sha256_original": "afa9f9b23eea2b14c6992f14ee26da6b11a46c7e038cd2bb7f69094dd4de4c43",
+   "request": "T2",
+   "model": "as recorded by higgsfield.b (ledger.json)",
+   "kind": "still",
+   "label": "Image made by AI"
+  },
+  {
+   "file": "sr07-sheet-480.webp",
+   "bytes": 44878,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-07/SR-07-push-in.mp4"
+   },
+   "sha256_original": "f70e499c79f8c7454ad31738fcc745d9a02ad8afc11e8a663437c346870a914e",
+   "request": "SR-07",
+   "model": "Push In preset (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    480,
+    270
+   ],
+   "clip_seconds": 15.08,
+   "frame_at_t": "floor((t mod 15.08) / 15.08 * 24)",
+   "note": "centre crop to 16:9"
+  },
+  {
+   "file": "sr17-sheet-480.webp",
+   "bytes": 51316,
+   "source": {
+    "vault": "dc25nk5g",
+    "path": "queue/SR-17/SR-17-moving-plate.mp4"
+   },
+   "sha256_original": "c3355dc26677a8b10eed46fd7063ed1efaaeda8ff19639f003857f316524bc59",
+   "request": "SR-17",
+   "model": "image to video (ledger.json)",
+   "kind": "clip-sheet",
+   "label": "Video made by AI",
+   "frames": 24,
+   "cols": 6,
+   "rows": 4,
+   "frame_px": [
+    480,
+    270
+   ],
+   "clip_seconds": 5.04,
+   "frame_at_t": "floor((t mod 5.04) / 5.04 * 24)",
+   "note": null
+  }
+ ],
+ "total_bytes": 1905411,
+ "limit": "Every file under 500 KB (Dinis Cruz, 29 Nov 2026); originals in the vault.",
+ "shown_publicly_note": "SR-02, SR-03 and SR-16 (briefed internal) may be shown: Dinis Cruz, in the film lead's session, 29 Nov 2026. SR-09 (presenter) stays internal."
+}

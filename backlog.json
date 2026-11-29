@@ -2,7 +2,52 @@
   "backlog": [
     {
       "id": "B1",
-      "what": "Write the brief: what the video says, for whom, and how long",
+      "what": "Brief, plan and capability map",
+      "status": "done"
+    },
+    {
+      "id": "B2",
+      "what": "Batch 1 of tests (SR-01 to SR-17), judged by higgsfield.c",
+      "status": "done"
+    },
+    {
+      "id": "B3",
+      "what": "Treatment v0.2, reviewed by c.maestro",
+      "status": "done"
+    },
+    {
+      "id": "B4",
+      "what": "v0.1 to v0.3: built, critics and viewers, voiced",
+      "status": "done"
+    },
+    {
+      "id": "B5",
+      "what": "v0.4: vertical, results in action, cover rule",
+      "status": "done"
+    },
+    {
+      "id": "B6",
+      "what": "Dinis's notes on v0.4: length (about 2:16 or towards 90 s) and cover",
+      "status": "doing"
+    },
+    {
+      "id": "B7",
+      "what": "v0.5: the factual fixes in v0.4/viewers.md",
+      "status": "todo"
+    },
+    {
+      "id": "B8",
+      "what": "Play the film on this site, then retire the studio copies",
+      "status": "todo"
+    },
+    {
+      "id": "B9",
+      "what": "The renewal verdict page, with higgsfield.c",
+      "status": "todo"
+    },
+    {
+      "id": "B10",
+      "what": "Release the signed version as a GitHub Release; hand it to instagram.c",
       "status": "todo"
     }
   ]

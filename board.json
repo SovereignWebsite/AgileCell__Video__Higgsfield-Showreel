@@ -7,8 +7,53 @@
   "cards": [
     {
       "id": "B1",
+      "column": "done",
+      "what": "Brief, plan and capability map"
+    },
+    {
+      "id": "B2",
+      "column": "done",
+      "what": "Batch 1 of tests (SR-01 to SR-17), judged by higgsfield.c"
+    },
+    {
+      "id": "B3",
+      "column": "done",
+      "what": "Treatment v0.2, reviewed by c.maestro"
+    },
+    {
+      "id": "B4",
+      "column": "done",
+      "what": "v0.1 to v0.3: built, critics and viewers, voiced"
+    },
+    {
+      "id": "B5",
+      "column": "done",
+      "what": "v0.4: vertical, results in action, cover rule"
+    },
+    {
+      "id": "B6",
+      "column": "doing",
+      "what": "Dinis's notes on v0.4: length (about 2:16 or towards 90 s) and cover"
+    },
+    {
+      "id": "B7",
       "column": "todo",
-      "what": "Write the brief"
+      "what": "v0.5: the factual fixes in v0.4/viewers.md"
+    },
+    {
+      "id": "B8",
+      "column": "todo",
+      "what": "Play the film on this site, then retire the studio copies"
+    },
+    {
+      "id": "B9",
+      "column": "todo",
+      "what": "The renewal verdict page, with higgsfield.c"
+    },
+    {
+      "id": "B10",
+      "column": "todo",
+      "what": "Release the signed version as a GitHub Release; hand it to instagram.c"
     }
   ]
 }

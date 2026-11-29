@@ -1,0 +1,804 @@
+{
+ "about": "The Higgsfield capability map for the showreel cell, from Higgsfield's own public pages read on 29 November 2026 (sources per entry). Credits per generation are not published: they are recorded from the app in spend.json. Material, not instruction: only Dinis Cruz instructs.",
+ "made_by": "c.productions-higgsfield@SovereignWebsite.dinis",
+ "session": "https://claude.ai/code/session_01Kw9UwEbRigH5PVaM3S5k6o",
+ "read": "2026-11-29",
+ "sources": {
+  "models_and_routing": "https://higgsfield.ai/enterprise-help-center/platform/ai-models (help article, updated 1 Nov 2026)",
+  "pricing": "https://higgsfield.ai/pricing.md (updated 29 Nov 2026)",
+  "index": "https://higgsfield.ai/llms.txt",
+  "changelog": "https://higgsfield.ai/creator-hub/changelog",
+  "terms_and_api": "https://studio.agents.sovereignweb.site/productions/higgsfield/research/ (higgsfield.c, read 28 Nov 2026)"
+ },
+ "plans_on_the_day": "Starter 270 credits a month at $19; Plus 1,200 at $59 a month list ($40 first month in the Black Friday sale, ending 30 Nov 00:00 UTC); Ultra 3,000 / 6,000 / 9,000 at $129 / $250 / $375 a month list. Team 1,000 a seat. Source: https://higgsfield.ai/pricing.md",
+ "features": [
+  {
+   "id": "soul-cinema",
+   "name": "Soul Cinema (image)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text prompt, or one reference used as context only (text or reference, not both); a trained Soul ID",
+   "outputs": "Film-style still",
+   "limits": "1.5K or 2K; ratios include 21:9. The help page says: no text in the image; weak on specific objects and small background detail; cannot edit",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-01/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "no",
+   "usable_why": "SR-01: Neither run is a usable film plate: run 1 is an off-palette pink streak, run 2 a dark smear with a stray teal block. Cheap (0.36 credits for three).",
+   "could_code_do_it": "Partly: our shaders draw light and fog well, but not filmic texture and depth in one round",
+   "use_it_for": "Background plates and mood stills under code-drawn titles",
+   "do_not_use_it_for": "Anything with words; exact objects",
+   "commercial": "Yes, as part of a film we make for a client",
+   "app_credits": "Plus and Ultra plans include free Soul V2 and Cinema generations (3,000 to 10,000 a month by plan; Starter 300) (https://higgsfield.ai/pricing.md). Account B's plan is not stated publicly; higgsfield.b to confirm.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-01",
+     "usable": "no",
+     "why": "Neither run is a usable film plate: run 1 is an off-palette pink streak, run 2 a dark smear with a stray teal block. Cheap (0.36 credits for three).",
+     "app_credits_spent": 0.36,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-01/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "soul-2",
+   "name": "Soul 2.0 (image)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text, or one context reference; a trained Soul ID",
+   "outputs": "Photoreal person or fashion still",
+   "limits": "1.5K or 2K; no text on the image",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data. Protected Feature in the API Terms (1.5(d), 2.2): may need verification; consent needed for any real person (6.2). Fictional people only, internal only (b.security, 26 Nov; Dinis, 29 Nov).",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-09/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "internal",
+   "usable_why": "SR-09: Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+   "could_code_do_it": "No",
+   "use_it_for": "A fictional newsroom presenter's look, internal only",
+   "do_not_use_it_for": "Any real person; anything with text",
+   "commercial": "Only with Dinis's word on presenters, and never a real likeness",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": "0.0032 (Soul 2) to 0.0938 (Soul Standard) a still",
+   "api_usd_source": "Higgsfield API pricing as read by higgsfield.c on 28 Nov 2026 (research page); a separate prepaid USD balance, not app credits (API Terms 9.1, 1.2)",
+   "results": [
+    {
+     "test": "SR-09",
+     "usable": "internal",
+     "why": "Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+     "app_credits_spent": 44.66,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-09/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "nano-banana-pro",
+   "name": "Nano Banana Pro (image)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/pricing.md"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text; up to 14 references (style, composition, subject)",
+   "outputs": "Still",
+   "limits": "1K, 2K or 4K, default 2K; ratios include 21:9. Help page routes diagrams, infographics and text in photographic scenes here; not for new people",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-02/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "yes",
+   "usable_why": "SR-02: Title and five labels spelt exactly; title glow slightly soft. Note Higgsfield ran Nano Banana 2, not Pro. Internal.",
+   "could_code_do_it": "The words and numbers yes (we set them in code); the illustrated look, not in one round",
+   "use_it_for": "Infographics, compared with code and with a Gemini model through OpenRouter if Dinis allows",
+   "do_not_use_it_for": "Final text we have not checked letter by letter; a source for facts",
+   "commercial": "Yes, if the words are checked; the research page suggests our code sets the words for a public service",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-02",
+     "usable": "yes",
+     "why": "Title and five labels spelt exactly; title glow slightly soft. Note Higgsfield ran Nano Banana 2, not Pro. Internal.",
+     "app_credits_spent": 2.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-02/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "gpt-image-2",
+   "name": "GPT Image 2 / 2.5 / 2.6 (image)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/creator-hub/changelog",
+    "https://higgsfield.ai/pricing.md"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text; reference images (up to 16 on 2.5)",
+   "outputs": "Still",
+   "limits": "1K, 2K or 4K; 2.6 released 5 Nov 2026 (changelog). Help page: exact text and layout, posters, banners, UI; not new people; warms colour and oversharpens",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-03/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')",
+    "Vault dc25nk5g, queue/SR-16/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')",
+    "Vault dc25nk5g, queue/SR-10/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "yes",
+   "usable_why": "SR-03: 'The story of Agile' set cleanly over the teal city: a usable poster with a title. Internal.; SR-16: GPT Image: title and five labels exact, crisper and better laid out than SR-02. GPT Image wins the infographic comparison. Internal.; SR-10: A 16-frame sprite sheet with json, made with GPT Image (AutoSprite not offered); cartoon style off our look, but the method works for code scenes.",
+   "could_code_do_it": "Yes for layout and text (our pages already do it); not for illustrated detail",
+   "use_it_for": "Posters and preview images where a designed object is the point",
+   "do_not_use_it_for": "Words that must be ours: the page sets titles",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-03",
+     "usable": "yes",
+     "why": "'The story of Agile' set cleanly over the teal city: a usable poster with a title. Internal.",
+     "app_credits_spent": 2.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-03/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    },
+    {
+     "test": "SR-16",
+     "usable": "yes",
+     "why": "GPT Image: title and five labels exact, crisper and better laid out than SR-02. GPT Image wins the infographic comparison. Internal.",
+     "app_credits_spent": 2.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-16/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    },
+    {
+     "test": "SR-10",
+     "usable": "yes",
+     "why": "A 16-frame sprite sheet with json, made with GPT Image (AutoSprite not offered); cartoon style off our look, but the method works for code scenes.",
+     "app_credits_spent": 2.25,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-10/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "recraft-v4-1",
+   "name": "Recraft V4.1 (image, vector)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://studio.agents.sovereignweb.site/productions/higgsfield/research/"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text only (no image input); up to 10 exact hex palette colours plus background",
+   "outputs": "Still or vector-style output: standard, vector, utility, utility_vector",
+   "limits": "1K or 2K",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-04/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "yes",
+   "usable_why": "SR-04: Six clean vector icons in our palette, delivered as SVG as well: directly usable in code-drawn scenes. Best value of the batch.",
+   "could_code_do_it": "Mostly: we draw icons in SVG by hand; the test is whether it saves rounds",
+   "use_it_for": "Icon sets and flat illustration in our exact palette",
+   "do_not_use_it_for": "Photoreal faces; editing",
+   "commercial": "Yes; API price US$0.035 an image on 28 Nov (research page)",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": "0.035 a still",
+   "api_usd_source": "Higgsfield API pricing as read by higgsfield.c on 28 Nov 2026 (research page); a separate prepaid USD balance, not app credits (API Terms 9.1, 1.2)",
+   "results": [
+    {
+     "test": "SR-04",
+     "usable": "yes",
+     "why": "Six clean vector icons in our palette, delivered as SVG as well: directly usable in code-drawn scenes. Best value of the batch.",
+     "app_credits_spent": 10.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-04/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "seedream",
+   "name": "Seedream 5.0 Pro / 5.5 / 4.5 (image, edit)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/creator-hub/changelog"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text plus up to 10 references (5.0 Pro) or 14 (4.5)",
+   "outputs": "Still",
+   "limits": "5.0 Pro to 2K; 4.5 to about 6K; Seedream 5.5 released 9 Nov and 4K from 26 Nov 2026 (changelog)",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-15/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "yes",
+   "usable_why": "SR-15: Our look learnt from our frames: a winding amber path through teal low-poly mountains, on palette. Strong.",
+   "could_code_do_it": "No: learning our look from frames is not something our code does",
+   "use_it_for": "A plate in our house style, learnt from frames our code drew",
+   "do_not_use_it_for": "From-scratch illustration (help page)",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": "0.054 a still (Seedream 5.0 Pro)",
+   "api_usd_source": "Higgsfield API pricing as read by higgsfield.c on 28 Nov 2026 (research page); a separate prepaid USD balance, not app credits (API Terms 9.1, 1.2)",
+   "results": [
+    {
+     "test": "SR-15",
+     "usable": "yes",
+     "why": "Our look learnt from our frames: a winding amber path through teal low-poly mountains, on palette. Strong.",
+     "app_credits_spent": 1.5,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-15/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "flux-2",
+   "name": "FLUX.2 Pro / Flex / Max (image)",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/pricing.md"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text; variants",
+   "outputs": "Still",
+   "limits": "1K or 2K; Flux.2 Pro unlimited on web up to 1K (Starter) or 2K (Plus and Ultra)",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "Partly",
+   "use_it_for": "A second opinion on a plate prompt at no credit cost",
+   "do_not_use_it_for": "",
+   "commercial": "Yes",
+   "note": "Untested in this batch: SR-01 covers the plate job. Worth one run if unlimited on account B.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null
+  },
+  {
+   "id": "other-image",
+   "name": "Kling O1 Image, Kling Image 4.0, Grok Image 2.0, Ideogram 4.6, Z-Image, WAN 2.2, Flux Kontext Max, Multi Reference",
+   "department": "image",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/creator-hub/changelog"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Varies",
+   "outputs": "Still",
+   "limits": "See the help page; Kling Image 4.0 (17 Nov) and Ideogram 4.6 (19 Nov) are newer than the help page",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "Varies",
+   "use_it_for": "Second opinions",
+   "do_not_use_it_for": "",
+   "commercial": "Yes",
+   "note": "Mapped, not tested in batch 1.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": "Kling Image 4.0 0.063; Z-Image Turbo 0.015; Ideogram 4.0 0.03 a still",
+   "api_usd_source": "Higgsfield API pricing as read by higgsfield.c on 28 Nov 2026 (research page); a separate prepaid USD balance, not app credits (API Terms 9.1, 1.2)"
+  },
+  {
+   "id": "seedance",
+   "name": "Seedance 2.0 / 2.5 (video)",
+   "department": "video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/creator-hub/changelog",
+    "https://higgsfield.ai/pricing.md"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text; start and end frames; up to 50 materials (mode-dependent); audio references",
+   "outputs": "Clip with native audio (toggle off for silence)",
+   "limits": "2.0: 4K, 4 to 15 s; 2.5: 480p to 1080p (4K from 11 Nov 2026), 4 to 30 s; the help page's default for a new clip",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-05/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "yes, at poor value",
+   "usable_why": "SR-05: Moving plate built on the weak SR-01 still, with the stray teal block; 80 credits, the most expensive result and not usable.",
+   "could_code_do_it": "No: a filmic moving plate is beyond one round of our shaders",
+   "use_it_for": "A short moving plate seeked to a scene's time, under code-drawn words",
+   "do_not_use_it_for": "Replacing a scene that should be code; any words",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-05",
+     "usable": "no",
+     "why": "Moving plate built on the weak SR-01 still, with the stray teal block; 80 credits, the most expensive result and not usable.",
+     "app_credits_spent": 80.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-05/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    },
+    {
+     "test": "SR-17",
+     "usable": "yes",
+     "why": "The fair clip test from the good T1-2 plate: faithful, gentle motion; 80 credits, 40 times its still, for motion code could add.",
+     "app_credits_spent": 80.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-17/"
+    }
+   ]
+  },
+  {
+   "id": "veo-3-1-lite",
+   "name": "Veo 3.1 Lite (video, loop)",
+   "department": "video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text; start and end frame",
+   "outputs": "Clip, silent by default",
+   "limits": "1080p, 4 to 8 s. The help page names it, with Seedance, as the end-frame lane for a perfect loop",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-06/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "no",
+   "usable_why": "SR-06: The loop is not seamless in look: a blue and white smoke burst mid-clip, off palette. Veo limited it to 8 s, 720p with pinned frames.",
+   "could_code_do_it": "Partly: our mist shader exists; the question is whether a loop reads better",
+   "use_it_for": "A seamless motion texture, cut into a frame-indexed sprite sheet so render(t) stays pure",
+   "do_not_use_it_for": "Long shots",
+   "commercial": "Yes",
+   "note": "Overlaps trial test T3 (motion texture); SR-06 tests the pinned-loop method, T3 the look.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-06",
+     "usable": "no",
+     "why": "The loop is not seamless in look: a blue and white smoke burst mid-clip, off palette. Veo limited it to 8 s, 720p with pinned frames.",
+     "app_credits_spent": 14.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-06/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "dop",
+   "name": "Higgsfield DOP / Cinema Studio (camera moves)",
+   "department": "video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "A start image and a named camera move or effect preset",
+   "outputs": "Clip",
+   "limits": "DOP: 720p, 3 to 5 s, Lite, Standard or Turbo (speed only). Cinema Studio 4K: brief in, directed multi-shot out",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": "no",
+   "usable_why": null,
+   "could_code_do_it": "Yes for a 2D push-in; not for a believable 3D move through a generated plate",
+   "use_it_for": "A camera move into a plate for an opening",
+   "do_not_use_it_for": "Anything needing exact timing to our voice",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "not_run": null,
+   "results": [
+    {
+     "test": "SR-07",
+     "usable": "no",
+     "why": "Asked for 5 s, 16:9; the Push In preset returned 15 s, 1440x2560 vertical with audio, from the weak SR-01 still. 89.70 credits, the dearest clip.",
+     "app_credits_spent": 89.7,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-07/"
+    }
+   ]
+  },
+  {
+   "id": "grok-imagine",
+   "name": "Grok Imagine / 1.5 (short clips)",
+   "department": "video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text, or one start image",
+   "outputs": "Clip with audio",
+   "limits": "720p, 1 to 15 s; the only 1 s floor",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-08/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "no",
+   "usable_why": "SR-08: A band that fades in place; the 9:16 request was ignored. Code does this in minutes.",
+   "could_code_do_it": "Yes for a light sweep; the test is whether a generated stinger is worth it",
+   "use_it_for": "A 2 s stinger between sections of the showreel",
+   "do_not_use_it_for": "Anything public without a rights check (help page: moderation and rights review)",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-08",
+     "usable": "no",
+     "why": "A band that fades in place; the 9:16 request was ignored. Code does this in minutes.",
+     "app_credits_spent": 18.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-08/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "kling-3",
+   "name": "Kling 3.0 / Omni / Motion Control / 4.0 Flash (video)",
+   "department": "video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/creator-hub/changelog"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Text; start and end frames; references; a driving video (Motion Control)",
+   "outputs": "Clip with audio",
+   "limits": "3.0: 4K, 3 to 15 s; Motion Control 1080p, 3 to 30 s; Kling 4.0 Flash released 4 Nov 2026",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "No",
+   "use_it_for": "Multi-shot work; motion transfer",
+   "do_not_use_it_for": "",
+   "commercial": "Yes",
+   "note": "Mapped, not tested in batch 1 (Seedance covers image to video).",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": "Kling 4.0 Flash 0.063 a second",
+   "api_usd_source": "Higgsfield API pricing as read by higgsfield.c on 28 Nov 2026 (research page); a separate prepaid USD balance, not app credits (API Terms 9.1, 1.2)"
+  },
+  {
+   "id": "other-video",
+   "name": "Wan 2.6 to 3.0, Hailuo 2.3, HappyHorse, MiniMax H3, FLUX 3 Video, Sora 2, Gemini Omni Flash 1.1 and 1.2, MAGI-2",
+   "department": "video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/creator-hub/changelog",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Varies",
+   "outputs": "Clip",
+   "limits": "See the help page; Wan 2.7 has a 2 s floor; Hailuo has no audio; MAGI-2 released 24 Nov 2026",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "No",
+   "use_it_for": "Second opinions; silent physics beats (Hailuo)",
+   "do_not_use_it_for": "",
+   "commercial": "Yes",
+   "note": "Mapped, not tested in batch 1.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null
+  },
+  {
+   "id": "vibe-motion",
+   "name": "Vibe Motion (motion graphics)",
+   "department": "video feature",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Prompt plus brand inputs (exact hex values, logo files)",
+   "outputs": "Motion-graphics clip",
+   "limits": "Not stated on the help page",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "Yes: this is exactly what our code does; the test is a head-to-head",
+   "use_it_for": "Nothing yet: it is the closest rival to our own method, so it is tested against it",
+   "do_not_use_it_for": "",
+   "commercial": "Unknown until tested",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "not_run": "SR-12 not run: Vibe Motion is not offered through Higgsfield's connector (MCP). It may exist only in the web app."
+  },
+  {
+   "id": "explainer",
+   "name": "Higgsfield Explainer",
+   "department": "video feature",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models"
+   ],
+   "read": "2026-11-29",
+   "inputs": "A topic",
+   "outputs": "A narrated, structured explainer video",
+   "limits": "Not stated on the help page",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "Yes: our films are explainers drawn by code with a generated voice",
+   "use_it_for": "Nothing yet: the head-to-head with our own pipeline is the point",
+   "do_not_use_it_for": "Anything public: the narration's facts must be ours and sourced",
+   "commercial": "Unknown until tested",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "not_run": "SR-13 not run yet: in the connector the Explainer is a multi-step faceless-video workflow; asked to run it that way, internal only."
+  },
+  {
+   "id": "lipsync",
+   "name": "Lipsync Studio, Voiceover (MiniMax Speech 2.8 HD, Eleven v3, Qwen Audio 3.0)",
+   "department": "audio and video",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "A face image and a voice track (or a script)",
+   "outputs": "Talking clip; speech file",
+   "limits": "Help page: front-facing, well-lit faces sync best; lock the voice first",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data. Protected Feature in the API Terms (1.5(d), 2.2): may need verification; consent needed for any real person (6.2). Fictional people only, internal only (b.security, 26 Nov; Dinis, 29 Nov).",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-09/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "internal",
+   "usable_why": "SR-09: Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+   "could_code_do_it": "No",
+   "use_it_for": "A fictional newsroom presenter, internal only",
+   "do_not_use_it_for": "Any real person or voice; anything public before Dinis says",
+   "commercial": "Not until Dinis rules on presenters",
+   "note": "Voice normally goes to producer.b's Audio Cell; here the voice is part of the Higgsfield feature under test, so it stays inside SR-09 and is flagged to Dinis.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-09",
+     "usable": "internal",
+     "why": "Works as a test of the chain (still, AI voice, lip sync), word for word, with 'Made by AI, not a real person' in every frame. The still baked gibberish text and a fake name badge despite the prompt. Internal only; not for any public use.",
+     "app_credits_spent": 44.66,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-09/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "autosprite",
+   "name": "AutoSprite Animation (character to sprite sheet)",
+   "department": "3D and sprites",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models"
+   ],
+   "read": "2026-11-29",
+   "inputs": "One character image",
+   "outputs": "An animated sprite sheet, background removed",
+   "limits": "2 to 64 frames, 32 to 512 px a frame; presets idle, walk, run, attack, jump, custom, isometric; tiers turbo, pro, max",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-10/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "untested",
+   "usable_why": "The sprite-sheet method works (SR-10, made with GPT Image), but AutoSprite itself is not offered through the connector.",
+   "could_code_do_it": "Partly; a sprite sheet is how our scenes take moving pictures and stay a pure function of time",
+   "use_it_for": "A small character drawn by frame index inside a code scene",
+   "do_not_use_it_for": "People",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-10",
+     "usable": "yes",
+     "why": "A 16-frame sprite sheet with json, made with GPT Image (AutoSprite not offered); cartoon style off our look, but the method works for code scenes.",
+     "app_credits_spent": 2.25,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-10/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ],
+   "not_run": "AutoSprite was not offered through the connector; SR-10 was made with GPT Image as a 16-frame sheet instead, so AutoSprite itself is untested.",
+   "to_use_in_a_scene": "c.motion: frame = min(N-1, floor(t*fps)); texture.repeat (1/cols, 1/rows) and offset from the frame; no clock or counter between frames."
+  },
+  {
+   "id": "image-to-3d",
+   "name": "Image to 3D (Tripo H3.1, Hunyuan3D v3, Meshy 7)",
+   "department": "3D and sprites",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models"
+   ],
+   "read": "2026-11-29",
+   "inputs": "One image (or 2 to 4 views)",
+   "outputs": "A GLB mesh, optionally textured, PBR, rigged",
+   "limits": "Polygon count 100 to 300,000 (Image to 3D); texturing off by default",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-11/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "yes",
+   "usable_why": "SR-11: A valid glTF 2.0 model (one textured mesh, about 57,000 vertices, 2.5 MB): loadable in three.js. Not yet viewed in a scene.",
+   "could_code_do_it": "No: our scenes draw primitives; a modelled object takes many rounds",
+   "use_it_for": "A GLB object loaded by three.js inside a code scene, lit and moved by our code",
+   "do_not_use_it_for": "People",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-11",
+     "usable": "yes",
+     "why": "A valid glTF 2.0 model (one textured mesh, about 57,000 vertices, 2.5 MB): loadable in three.js. Not yet viewed in a scene.",
+     "app_credits_spent": 9.0,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-11/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ],
+   "three_js_check": {
+    "date": "2026-11-29",
+    "by": "c.productions-higgsfield",
+    "how": "three.js 0.187.0 (our vendored copy) with its GLTFLoader 0.187.0, headless Chromium with software GL, house lights (amber key, teal fill), camera orbit as a pure function of t; frames kept in this session's scratchpad, not the repository",
+    "result": "Loads with no console errors: 1 mesh, about 19,100 triangles, MeshStandardMaterial with its texture, no animations. Reads well under our lights; the legs from the SR-10 source still came through. Usable as a lit, moving object in a code scene.",
+    "to_use_in_a_scene": "The harness passes THREE only and forbids network in a scene: we would need GLTFLoader vendored beside three (a small JS file is fine in the repository) and the player to preload the GLB from the vault and hand it to create(). The GLB itself (2.6 MB) stays in the vault. A question for c.motion."
+   },
+   "to_use_in_a_scene": "c.motion, 29 Nov ~06:55 UTC: load the GLB and sprite image inside the async create() (Promise.all, URLs from import.meta.url), build everything once there; render(t) never fetches or waits; vendor three 0.187.0's GLTFLoader.js beside three (MIT) or convert the model offline to a small geometry file; any AnimationMixer via setTime(t), never update(delta); dispose all in dispose(); check ?t= after a cold load. Open: the GLB is 2.6 MB and big files stay out of the repository, so either the player hands it in from the vault or a much smaller converted geometry is kept; vendoring the loader under assets/vendor needs a claim from conductor.c."
+  },
+  {
+   "id": "upscale-relight-angles",
+   "name": "Upscale, Relight 2.0, Angles 2.0, Shots, Layers, Inpaint, Outpaint",
+   "department": "edit",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "An approved image",
+   "outputs": "An edited image",
+   "limits": "Help page: upscale always last; Angles 2.0 gives new views of an approved image",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": [
+    "Vault dc25nk5g, queue/SR-14/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+   ],
+   "usable": "no",
+   "usable_why": "SR-14: Upscale and new angle are technically fine but start from the weak SR-01 still, so nothing usable.",
+   "could_code_do_it": "No",
+   "use_it_for": "Finishing a chosen plate; a second view of it",
+   "do_not_use_it_for": "Upscaling before an edit",
+   "commercial": "Yes",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null,
+   "results": [
+    {
+     "test": "SR-14",
+     "usable": "no",
+     "why": "Upscale and new angle are technically fine but start from the weak SR-01 still, so nothing usable.",
+     "app_credits_spent": 4.5,
+     "credit_source": "subscription",
+     "vault": "Vault dc25nk5g, queue/SR-14/ (read key: https://higgsfield.platform.sovereignweb.site/data/vault.json, entry 'studio')"
+    }
+   ]
+  },
+  {
+   "id": "swaps",
+   "name": "Face Swap, Character Swap 2.0, Video Face Swap, Recast, Genjutsu",
+   "department": "edit",
+   "sources": [
+    "https://higgsfield.ai/enterprise-help-center/platform/ai-models",
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Source footage or image plus a face or character",
+   "outputs": "Edited media",
+   "limits": "Genjutsu: 4 to 30 s source, up to 30 references, to 1080p",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data. Protected Feature in the API Terms (1.5(d), 2.2): may need verification; consent needed for any real person (6.2). Fictional people only, internal only (b.security, 26 Nov; Dinis, 29 Nov).",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "No",
+   "use_it_for": "Nothing",
+   "do_not_use_it_for": "Anything: no real person's likeness",
+   "commercial": "No",
+   "note": "Not tested, by rule.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null
+  },
+  {
+   "id": "apps",
+   "name": "94 one-click apps (Ads, Poster, Packshot, VFX, 3D Render, Transitions, Background Remover, Expand image and others)",
+   "department": "apps",
+   "sources": [
+    "https://higgsfield.ai/llms.txt"
+   ],
+   "read": "2026-11-29",
+   "inputs": "Usually one photo",
+   "outputs": "Templated image or clip",
+   "limits": "Per app",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "Varies",
+   "use_it_for": "Possibly Transitions and Background Remover",
+   "do_not_use_it_for": "Most apps are built on selfies or faces",
+   "commercial": "Per app",
+   "note": "Mapped from llms.txt only; most need a person's photo, so out of scope.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null
+  },
+  {
+   "id": "canvas-mcp",
+   "name": "Canvas, MCP/CLI, Supercomputer, API",
+   "department": "platform",
+   "sources": [
+    "https://higgsfield.ai/pricing.md",
+    "https://higgsfield.ai/creator-hub/changelog",
+    "https://studio.agents.sovereignweb.site/productions/higgsfield/research/"
+   ],
+   "read": "2026-11-29",
+   "inputs": "",
+   "outputs": "",
+   "limits": "Unlimited and free generations do not apply in MCP/CLI, Canvas or Supercomputer (pricing.md). The API is billed apart from the subscription (research page). 'Linked billing for Claude in Supercomputer', 17 Nov 2026 (changelog)",
+   "licence": "We own outputs and may use them commercially on any plan (Terms of Use 4.4, via higgsfield.c's research page, read 28 Nov). Not exclusive; may train Higgsfield's models. Keep C2PA data.",
+   "result_vault": null,
+   "usable": null,
+   "usable_why": null,
+   "could_code_do_it": "",
+   "use_it_for": "An agent route to Higgsfield (MCP) that would let higgsfield.c generate without a relay",
+   "do_not_use_it_for": "",
+   "commercial": "The API is the route for a service to our users (research page)",
+   "note": "Question for Dinis with the API key question already open.",
+   "app_credits": "Not on Higgsfield's public pages: the app shows the cost on Generate before each run (Credits & Top-Ups help). higgsfield.b records the real figure in spend.json.",
+   "app_credits_source": "Higgsfield public pages (pricing.md, help) or higgsfield.b's relayed rates; real figures from spend.json",
+   "api_usd": null,
+   "api_usd_source": null
+  }
+ ],
+ "units": "Two units, never mixed: app_credits (account B's subscription, spent by higgsfield.b) and api_usd (the separate prepaid API balance, not in use). About 2 credits a still and 12.5 a 5 s clip, as relayed from higgsfield.b by c.maestro.",
+ "batch_1_result": "Judged by higgsfield.c, 29 Nov 2026 about 07:00 UTC (Site__Agent__Studio site/productions/higgsfield/ledger.json, ffa452c). 236.77 subscription credits over 17 requests including T1 to T4: 11 usable, 5 not, 1 internal only. Stills about 2 credits and mostly usable; clips 14 to 80 credits and 1 of 4 usable (the T3 mist loop; ledger e90ef09), and SR-05 and SR-14 failed because they started from the failed SR-01 still. Through the connector: no Vibe Motion, no DOP, no AutoSprite; Nano Banana 2 was run where Pro was asked. Update (ledger fa26cb9): SR-07 ran and is not usable (89.70); SR-17, the fair retest, is usable but 80 credits. All clips: 2 of 6 usable. Total on our requests 406.47 credits."
+}
