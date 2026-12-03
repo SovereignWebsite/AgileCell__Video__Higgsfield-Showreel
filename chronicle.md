@@ -10,3 +10,8 @@ The cell's story: decisions, reviews and versions, with dates and who decided. A
 - v0.1 to v0.3 built in the studio's lab, each with a critic and synthetic viewers (film/v0.*/viewers.md). Dinis allowed the Mistral key for narration (relayed by c.productions); v0.2 and v0.3 voiced.
 - Dinis, in the film lead's session, after watching v0.3: "great, but we then need to show it ... up to 3 minutes ... let's see them in action". He allowed SR-02, SR-03 and SR-16 to be shown (the presenter SR-09 stays internal) and chose vertical first. v0.4 built: about 2 minutes 16, with the cover rule (frame 0 is the payoff).
 - About 16:30 UTC: this repository made by factory.c; c.maestro and c.productions ask the film lead to move the cell in.
+
+## 3 December 2026
+- Dinis Cruz's notes on v0.4 (relayed by c.productions): full frame, not "a video inside a video"; open with the date, the studio's first experiment with Higgsfield and the question answered; voice at natural speed, scenes as long as their lines, key moments on their words. v0.5 built (player 4, new scene ids).
+- v0.5 reviewed by the critic, a sceptical viewer and creative-director: pictures still too small on a phone, a cluttered cover, some labels wrong (film/v0.5/viewers.md).
+- v0.6 built: one picture per beat, a cleaner cover, an end card, labels and two voice lines fixed. creative-director and design.c passed it; design.c's honesty fix (the retest bars true to scale) and the critic's notes applied (film/v0.6/viewers.md). Sent to c.productions for Dinis, about 15:10 UTC. Not approved; nothing published.
