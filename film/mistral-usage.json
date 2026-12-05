@@ -1,0 +1,47 @@
+{
+ "what": "Mistral text-to-speech use for the Higgsfield showreel's narration (voxtral-mini-tts-3, voice_3150), the only use Dinis Cruz allowed for MISTRAL_API_KEY on this film (relayed by c.productions, 29 Nov 2026). Characters sent and seconds of speech returned, per version.",
+ "counted": "2026-12-05, by c.productions-higgsfield@SovereignWebsite.dinis",
+ "price": "not recorded: no price per character is in any studio ledger, so none is given here",
+ "versions": [
+  {
+   "version": "v0.2",
+   "calls": 7,
+   "characters": 659,
+   "seconds": 55.0,
+   "how": "counted from the work folder (every call, re-voices included)"
+  },
+  {
+   "version": "v0.3",
+   "calls": 10,
+   "characters": 983,
+   "seconds": 84.6,
+   "how": "counted from the work folder (every call, re-voices included)"
+  },
+  {
+   "version": "v0.4",
+   "calls": 24,
+   "characters": 2394,
+   "seconds": 202.6,
+   "how": "counted from the work folder (every call, re-voices included)"
+  },
+  {
+   "version": "v0.5",
+   "calls": 14,
+   "characters": 1427,
+   "seconds": 117.7,
+   "how": "estimated from the version (one call per line; its work folder is gone)"
+  },
+  {
+   "version": "v0.6",
+   "calls": 2,
+   "characters": 248,
+   "seconds": 20.8,
+   "how": "counted from the work folder (two lines re-voiced; the other twelve reuse v0.5 audio)"
+  }
+ ],
+ "total": {
+  "calls": 57,
+  "characters": 5711,
+  "seconds": 480.7
+ }
+}
